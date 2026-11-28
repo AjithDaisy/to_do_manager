@@ -1,0 +1,9 @@
+# pycharm files
+.idea/
+.venv/
+
+# python default runs
+__pycache__/
+
+# test datasets
+tasks.json
